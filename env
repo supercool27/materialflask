@@ -1,0 +1,21 @@
+# Debug mode (True in development, False in production)
+DEBUG=True
+
+# Flask app config
+FLASK_APP=run.py
+FLASK_ENV=development
+
+# Secret key (use any random string here)
+SECRET_KEY=super_secret_key_123
+
+# Assets (static files root)
+ASSETS_ROOT=/static/assets
+
+# Database
+# Leave these blank for SQLite (auto-generated db.sqlite file will be used)
+DB_ENGINE=
+DB_HOST=
+DB_NAME=
+DB_USERNAME=
+DB_PASS=
+DB_PORT=
